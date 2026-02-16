@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> To-Do List 🐱</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Animated Cat Header -->
+        <div class="cat-header">
+            <div class="cat">
+                <div class="cat-ear left"></div>
+                <div class="cat-ear right"></div>
+                <div class="cat-face">
+                    <div class="cat-eye left"></div>
+                    <div class="cat-eye right"></div>
+                    <div class="cat-nose"></div>
+                    <div class="cat-whiskers left">
+                        <div class="whisker"></div>
+                        <div class="whisker"></div>
+                        <div class="whisker"></div>
+                    </div>
+                    <div class="cat-whiskers right">
+                        <div class="whisker"></div>
+                        <div class="whisker"></div>
+                        <div class="whisker"></div>
+                    </div>
+                    <div class="cat-mouth"></div>
+                </div>
+            </div>
+            <h1>🐾 My To-Do List 🐾</h1>
+        </div>
+
+        <!-- Task Input Section -->
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Add a new task... 🐱">
+            <button id="addBtn" onclick="addTask()">
+                <span>Add Task</span>
+                <span class="paw">🐾</span>
+            </button>
+        </div>
+
+        <!-- Tasks Counter -->
+        <div class="task-counter">
+            <span id="totalTasks">0</span> tasks | 
+            <span id="completedTasks">0</span> completed
+        </div>
+
+        <!-- Tasks List -->
+        <ul id="taskList" class="task-list"></ul>
+
+        <!-- Cute Cat Footer -->
+        <div class="cat-footer">
+            <div class="paw-prints">
+                <span>🐾</span>
+                <span>🐾</span>
+                <span>🐾</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
